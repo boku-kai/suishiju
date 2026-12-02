@@ -1,0 +1,33 @@
+{
+ "id": "w192",
+ "repo": "suishiju",
+ "repository": "https://github.com/boku-kai/suishiju",
+ "title": "出師頌",
+ "writer": "",
+ "script": "楷書",
+ "era": "晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 174,
+  "books": [
+   {
+    "book": "宋拓晋唐小楷 出師頌 (1932 年の複製)",
+    "year": "1932",
+    "source": "https://dl.ndl.go.jp/pid/1192938",
+    "holder": "国立国会図書館",
+    "count": 174,
+    "scripts": {
+     "章草": 174
+    }
+   }
+  ]
+ }
+}
